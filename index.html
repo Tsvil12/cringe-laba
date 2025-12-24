@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅 Кликни Санту!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Контейнер для Санты -->
+    <div class="santa-container">
+        <img src="assets/santa.png" alt="Дед Мороз" id="santa" class="santa-img">
+        <div class="click-hint">КЛИКНИ МЕНЯ!</div>
+    </div>
+
+    <!-- Кнопка будет создаваться динамически в JS -->
+    <div id="buttonContainer"></div>
+
+    <!-- Аудио (скрыто) -->
+    <audio id="santaSound" src="assets/sound.mp3"></audio>
+    
+    <!-- Холст для фейерверка -->
+    <canvas id="fireworksCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
